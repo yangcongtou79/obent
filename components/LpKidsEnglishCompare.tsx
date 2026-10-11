@@ -16,9 +16,12 @@ const C = {
   borderWeak: "rgba(150,150,150,0.2)",
 };
 
-// Affiliate links to fill in after ASP approval
+// Affiliate links — fill in after ASP approval
 const ESLCLUB_LINK = "";
 const NOVAKID_LINK = "";
+// Measurement image URLs — fill in when links are approved
+const ESLCLUB_MEASUREMENT = "";
+const NOVAKID_MEASUREMENT = "";
 
 function formatDate(iso: string) {
   const [y, m, d] = iso.split("-");
@@ -106,91 +109,34 @@ function SchoolPhoto({ src, alt, width, height }: { src: string; alt: string; wi
   );
 }
 
-function EyecatchSvg() {
-  return (
-    <svg
-      viewBox="0 0 600 250"
-      className="w-full block"
-      role="img"
-      aria-label="小学生のオンライン英語スクール3校を目的別に比べた記事のバナー"
-      style={{ maxHeight: 210 }}
-    >
-      {/* Background */}
-      <rect width="600" height="250" fill="#ffffff" />
-      {/* Polka dots */}
-      {Array.from({ length: 10 }, (_, row) =>
-        Array.from({ length: 16 }, (_, col) => (
-          <circle key={`${row}-${col}`} cx={col * 40 + 20} cy={row * 28 + 14}
-            r="3" fill={C.pale} />
-        ))
-      )}
-      {/* Navy border with gaps at top-right and bottom-left */}
-      <path d="M20,10 L440,10" stroke={C.main} strokeWidth="10" fill="none" />
-      <path d="M590,10 L590,240" stroke={C.main} strokeWidth="10" fill="none" />
-      <path d="M160,240 L590,240" stroke={C.main} strokeWidth="10" fill="none" />
-      <path d="M10,10 L10,130" stroke={C.main} strokeWidth="10" fill="none" />
-      {/* Top ribbon */}
-      <rect x="30" y="28" width="240" height="28" fill={C.marker} rx="2" />
-      <text x="150" y="47" textAnchor="middle" fontSize="13" fontWeight="700" fill={C.text}>
-        2026年10月 情報確認
-      </text>
-      {/* Main text */}
-      <text x="50" y="110" fontSize="38" fontWeight="900" fill={C.main}
-        style={{ fontFamily: "sans-serif" }}>小学生の</text>
-      <text x="50" y="158" fontSize="38" fontWeight="900" fill={C.main}
-        style={{ fontFamily: "sans-serif" }}>オンライン英語</text>
-      {/* Bottom ribbon */}
-      <rect x="30" y="178" width="240" height="28" fill={C.marker} rx="2" />
-      <text x="150" y="197" textAnchor="middle" fontSize="13" fontWeight="700" fill={C.text}>
-        目的別に比べた3校
-      </text>
-      {/* Child at laptop line drawing */}
-      <g transform="translate(430,50)" stroke={C.main} strokeWidth="2" fill="none" strokeLinecap="round">
-        {/* Head */}
-        <circle cx="70" cy="28" r="20" stroke={C.main} strokeWidth="2" />
-        {/* Body */}
-        <path d="M70,48 L70,100" />
-        {/* Arms */}
-        <path d="M70,65 L40,85 M70,65 L100,75" />
-        {/* Laptop screen */}
-        <rect x="28" y="88" width="80" height="55" rx="3" />
-        <line x1="28" y1="142" x2="108" y2="142" />
-        {/* Legs */}
-        <path d="M70,100 L55,145 M70,100 L85,145" />
-      </g>
-    </svg>
-  );
-}
-
 const COMPARISON_ROWS = [
   { label: "向いている家庭", campustop: "予約と学習管理を任せたい", eslclub: "英検などの目標がある", novakid: "まず英語に慣れさせたい" },
-  { label: "対象", campustop: "小学生", eslclub: "小学1年生〜高校3年生", novakid: "4歳から（年齢別のコース）" },
+  { label: "対象", campustop: "小学生〜高校生", eslclub: "小学1年生〜高校3年生", novakid: "4歳から（年齢別のコース）" },
   { label: "講師", campustop: "フィリピン人の教師。計画と予約は日本人コーチが担当", eslclub: "バイリンガル講師", novakid: "資格を持つ外国人講師。英語だけで進める" },
   { label: "1回のレッスン", campustop: "25分（毎日）", eslclub: "45分（週1〜3回）", novakid: "25分（前後の予習と復習を合わせて約40分）" },
   { label: "形式", campustop: "マンツーマン", eslclub: "完全マンツーマン", novakid: "マンツーマン。ゲームやスライドを使う" },
-  { label: "予約", campustop: "コーチが代行", eslclub: "曜日と時間を決めて通う形（※要確認）", novakid: "自分で予約" },
+  { label: "予約", campustop: "コーチが代行", eslclub: "曜日ごとの時間割の枠で受講", novakid: "保護者が日時を選んで予約" },
   { label: "親へのサポート", campustop: "月1回の面談、毎日のフィードバック、LINEでの相談", eslclub: "目標に合わせたカリキュラム、レッスン後のフィードバック", novakid: "レッスン後のフィードバック、録画、進捗の画面、保護者用アプリ" },
   { label: "料金の目安", campustop: "月額固定。金額は相談会で案内", eslclub: "週1回で月33,000円から（教材費は別）。入会金22,000円", novakid: "月15,440円から（公式ページの表示例）" },
   { label: "無料で試せること", campustop: "無料個別相談会", eslclub: "無料体験レッスン（期間限定）", novakid: "無料体験レッスン（クレカ登録不要）" },
-  { label: "使う端末", campustop: "※要確認", eslclub: "※要確認", novakid: "パソコン推奨（スマホは非推奨）" },
 ];
 
 const FAQS = [
   {
     q: "英語を習ったことがなくても大丈夫ですか。",
-    a: "英語を初めて学ぶ子どもでも受けられます。CampusTop とNovaKid は初心者向けのコースがあります。ESL club も入門レベルから対応しています。",
+    a: "CampusTop は、無料個別相談会で今の英語レベルを確認し、学習プランを提案します。ESL club は、英検の5級から1級までに対応しています。NovaKid は、4〜5歳からの年齢別のコースがあります。",
   },
   {
-    q: "2つのスクールの無料体験や相談会を、両方受けてもいいですか。",
-    a: "スクールごとに1家庭1回の制限があります。複数のスクールの体験や相談会を別々に受けることは、各スクールの規約で禁止されていません。",
+    q: "体験や相談会のあとに、入会しないといけませんか。",
+    a: "CampusTop は、相談会のあとに入会する必要はないと公式サイトに明記しています。ESL club と NovaKid は、申込ページで体験のあとの流れを確認してください。",
   },
   {
     q: "スマホやタブレットで受けられますか。",
-    a: "NovaKid はパソコンでの受講を推奨しており、スマホは非推奨です。CampusTop と ESL club は公式サイトに記載がないため、体験や相談会で確認してください。",
+    a: "NovaKid は、パソコンでの受講を推奨していて、スマホは推奨していません。CampusTop と ESL club は公式サイトに記載がないため、相談会や体験の申込のときに確認してください。",
   },
   {
     q: "習い事や学校の予定と両立できますか。",
-    a: "CampusTop はレッスンのスケジュールを曜日ごとに設定でき、予約はコーチが代行します。ESL club は週1〜3回の曜日と時間を決めて通います。NovaKid は都度予約の形です。",
+    a: "CampusTop は、曜日ごとにレッスンの時間を設定でき、予約はコーチが代行します。ESL club は、曜日ごとの時間割の枠で受講します。NovaKid は、保護者が日時を選んで予約します。",
   },
 ];
 
@@ -206,11 +152,15 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
         <img src={item.measurementImageUrl} width={1} height={1} alt=""
           aria-hidden="true" style={{ position: "absolute", opacity: 0, pointerEvents: "none" }} />
       )}
-      {ESLCLUB_LINK && (
-        // ESL club 計測用画像（承認後に URL を入れる）
+      {ESLCLUB_LINK && ESLCLUB_MEASUREMENT && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={""} width={1} height={1} alt="" aria-hidden="true"
-          style={{ position: "absolute", opacity: 0, pointerEvents: "none" }} />
+        <img src={ESLCLUB_MEASUREMENT} width={1} height={1} alt=""
+          aria-hidden="true" style={{ position: "absolute", opacity: 0, pointerEvents: "none" }} />
+      )}
+      {NOVAKID_LINK && NOVAKID_MEASUREMENT && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={NOVAKID_MEASUREMENT} width={1} height={1} alt=""
+          aria-hidden="true" style={{ position: "absolute", opacity: 0, pointerEvents: "none" }} />
       )}
 
       <div style={{ backgroundColor: C.bg, minHeight: "100vh" }}>
@@ -230,7 +180,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
           <article style={{ padding: "0 16px 48px" }}>
 
             {/* H1 + 情報確認日 */}
-            <div style={{ paddingTop: 24, paddingBottom: 8 }}>
+            <div style={{ paddingTop: 16, paddingBottom: 8 }}>
               <h1 style={{ fontSize: 22, fontWeight: 700, color: C.text, lineHeight: 1.4, marginBottom: 12 }}>
                 {item.title}
               </h1>
@@ -239,23 +189,23 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
               </p>
             </div>
 
-            {/* アイキャッチ */}
+            {/* アイキャッチ バナー */}
             <div style={{ margin: "16px 0" }}>
-              <EyecatchSvg />
+              <Image
+                src="/images/lp/kids-english-compare-hero.jpg"
+                alt="小学生のオンライン英語スクール3校を目的別に比べた記事のバナー"
+                width={1200}
+                height={675}
+                className="w-full h-auto block"
+                sizes="(min-width: 720px) 688px, 100vw"
+                priority
+              />
             </div>
 
-            {/* リード文 */}
-            <div style={{ margin: "24px 0" }}>
-              <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text, marginBottom: 24 }}>
-                オンラインの英語スクールは、送迎がいらない一方で、何を基準に選べばよいか分かりにくい習い事です。
-              </p>
-              <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text, marginBottom: 24 }}>
-                このページでは、子ども向けのオンライン英語スクール3校を、対象年齢、講師、レッスン時間、親のサポート、料金、無料で試せることの6つの項目で比べました。
-              </p>
-              <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
-                3校は得意なことが違います。下の早見表で、家庭の目的に近いものから確認してください。
-              </p>
-            </div>
+            {/* ファーストビュー用リード（1段落） */}
+            <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text, margin: "12px 0" }}>
+              3校は得意なことが違います。家庭の目的に近いものから確認してください。
+            </p>
 
             {/* タイプ別早見表 */}
             <div id="early-view"
@@ -283,6 +233,16 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
               </div>
             </div>
 
+            {/* 残りのリード文 */}
+            <div style={{ margin: "24px 0" }}>
+              <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text, marginBottom: 24 }}>
+                オンラインの英語スクールは、送迎がいらない一方で、何を基準に選べばよいか分かりにくい習い事です。
+              </p>
+              <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
+                このページでは、子ども向けのオンライン英語スクール3校を、対象年齢、講師、レッスン時間、親のサポート、料金、無料で試せることの6つの項目で比べました。
+              </p>
+            </div>
+
             {/* 目次 */}
             <details style={{ margin: "32px 0", border: `1px solid ${C.main}`, borderRadius: 4 }}>
               <summary style={{
@@ -303,10 +263,10 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
                     { href: "#choose", label: "3つの質問で選ぶ" },
                     { href: "#check", label: "申し込む前に確認しておくこと" },
                     { href: "#faq", label: "よくある質問" },
-                  ].map((item) => (
-                    <li key={item.href}>
-                      <a href={item.href} style={{ color: C.main, fontSize: 15, lineHeight: 1.6 }}>
-                        {item.label}
+                  ].map((tocItem) => (
+                    <li key={tocItem.href}>
+                      <a href={tocItem.href} style={{ color: C.main, fontSize: 15, lineHeight: 1.6 }}>
+                        {tocItem.label}
                       </a>
                     </li>
                   ))}
@@ -344,11 +304,11 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
                     <tr key={i} style={{ backgroundColor: i % 2 === 1 ? "#fafaf9" : "#fff" }}>
                       <td style={{
                         position: "sticky", left: 0, zIndex: 1,
-                        backgroundColor: i % 2 === 1 ? C.pale : C.pale,
+                        backgroundColor: C.pale,
                         padding: "10px 12px", border: `1px solid ${C.border}`,
                         fontWeight: 700, fontSize: 13, verticalAlign: "top",
                       }}>{row.label}</td>
-                      {([row.campustop, row.eslclub, row.novakid]).map((val, j) => (
+                      {[row.campustop, row.eslclub, row.novakid].map((val, j) => (
                         <td key={j} style={{
                           padding: "10px 12px", border: `1px solid ${C.border}`,
                           verticalAlign: "top", lineHeight: 1.6,
@@ -380,7 +340,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
               </table>
             </div>
             <p style={{ fontSize: 12, color: C.dim, marginTop: 8, lineHeight: 1.6 }}>
-              料金と内容は2026年10月10日に各社の公式サイトで確認したものです。最新の情報は公式サイトで確認してください。
+              料金と内容は2026年10月11日に各社の公式サイトで確認したものです。最新の情報は公式サイトで確認してください。
             </p>
 
             {/* ===== 3校の特徴 ===== */}
@@ -395,7 +355,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
             />
             <div style={{ display: "flex", flexDirection: "column", gap: 24, marginTop: 20 }}>
               <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
-                レッスンは自宅で1日25分のマンツーマン。教師はフィリピン人で、子どもの英語力に合わせて進めます。
+                レッスンは自宅で1日25分のマンツーマン。教師はフィリピン人です。学習プランは、子どものレベルと目標に合わせてコーチが作ります。
               </p>
               <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
                 <mark style={{ backgroundColor: C.marker, fontWeight: 700 }}>
@@ -432,7 +392,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 24, marginTop: 20 }}>
               <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
-                オンラインでの完全マンツーマン。講師はバイリンガルで、日本語も使いながらレッスンを進めます。
+                オンラインでの完全マンツーマン。講師は全員バイリンガルです。
               </p>
               <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
                 <mark style={{ backgroundColor: C.marker, fontWeight: 700 }}>
@@ -441,7 +401,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
                 宿題は子どもが一人で取り組める設計で、レッスンのあとに保護者へフィードバックがあります。
               </p>
               <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
-                小学1年生から高校3年生まで対象。週1〜3回の固定曜日で通います。
+                小学1年生から高校3年生まで対象です。コースは週1回から週3回まで選べます。
               </p>
             </div>
             <CheckBox heading="こんな家庭に合う" navy items={[
@@ -501,7 +461,6 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
             {/* ===== 3つの質問で選ぶ ===== */}
             <H2 id="choose">3つの質問で選ぶ</H2>
 
-            {/* Decision tree diagram */}
             <div style={{
               border: `2px solid ${C.main}`, borderRadius: 8, padding: "20px 16px",
               backgroundColor: C.pale, marginBottom: 32,
@@ -516,7 +475,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
                   { q: "子どもは4〜6歳？", ans: "NovaKid", href: "#novakid" },
                   { q: "英検など目標がある？", ans: "ESL club", href: "#eslclub" },
                   { q: "予約や確認を任せたい？", ans: "CampusTop", href: "#campustop" },
-                ].map((item, i) => (
+                ].map((treeItem, i) => (
                   <div key={i}>
                     <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                       <div style={{
@@ -525,16 +484,16 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
                         padding: "10px 16px", fontSize: 15, fontWeight: 600, color: C.text,
                         textAlign: "center",
                       }}>
-                        {item.q}
+                        {treeItem.q}
                       </div>
                       <div style={{ display: "flex", alignItems: "center", gap: 4, whiteSpace: "nowrap" }}>
                         <span style={{ fontSize: 13, color: C.dim }}>はい</span>
                         <span style={{ fontSize: 16, color: C.main }}>→</span>
-                        <a href={item.href} style={{
+                        <a href={treeItem.href} style={{
                           fontSize: 14, fontWeight: 700, color: "#fff",
                           backgroundColor: C.main, borderRadius: 4,
                           padding: "4px 10px", textDecoration: "none",
-                        }}>{item.ans}</a>
+                        }}>{treeItem.ans}</a>
                       </div>
                     </div>
                     {i < 2 && (
@@ -550,10 +509,10 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
 
             <H3>子どもが4〜6歳 → NovaKid</H3>
             <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text, marginBottom: 16 }}>
-              英語に初めてふれる子どもには、ゲーム感覚で進めるNovaKidが合います。英語だけで進むレッスンが、英語を「聞いて話す」習慣の土台になります。
+              英語に初めてふれる子どもには、ゲーム感覚で進めるNovaKidが合います。英語だけで進むレッスンなので、英語を聞く時間を自然に作れます。
             </p>
             <p style={{ fontSize: 15, lineHeight: 1.8, color: C.text }}>
-              小学校入学後でも、英語が初めての子どもには有効な選択肢です。
+              小学生でも、英語が初めてなら候補になります。
             </p>
 
             <H3>英検など目標がある → ESL club</H3>
@@ -575,9 +534,8 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
             {/* ===== 確認しておくこと ===== */}
             <H2 id="check">申し込む前に確認しておくこと</H2>
             <CheckBox heading="共通で確認しておくこと" navy items={[
-              "無料体験や相談会は、どのスクールも1家庭1回まで",
               "使う端末（パソコン、タブレット）と、ネット環境",
-              "体験や相談会のあとに、入会するかは家庭で決められる",
+              "体験や相談会のあとの流れ（入会の案内など）",
               "料金は、入会金や教材費も含めて確認する",
             ]} />
 
@@ -627,7 +585,7 @@ export default function LpKidsEnglishCompare({ item }: { item: LpData }) {
             fontSize: 12, color: C.dim, lineHeight: 1.8,
           }}>
             <p>情報確認日：{infoDateStr}</p>
-            <p style={{ marginTop: 4 }}>出典：CampusTop（既存LPの情報）、ESL club公式サイト（eslclub.jp）、NovaKid公式サイト（novakidschool.com/ja/）</p>
+            <p style={{ marginTop: 4 }}>出典：CampusTop公式サイト（qqeng.com）、ESL club公式サイト（eslclub.jp）、NovaKid公式サイト（novakidschool.com/ja/）</p>
             <p style={{ marginTop: 4 }}>この記事にはプロモーション（広告）が含まれます。</p>
             <p style={{ marginTop: 8 }}>運営者：{site.owner}　連絡先：{site.email}</p>
             <p style={{ marginTop: 4 }}>&copy; {new Date().getFullYear()} {site.owner}</p>

@@ -324,7 +324,7 @@ export const lpItems: LpData[] = [
     ctaLabel: "CampusTopの無料個別相談会を見る",
     affiliateUrl: "https://px.a8.net/svt/ejp?a8mat=4BE8KV+5CWIBM+4HHM+ZPKV6&a8ejpredirect=https%3A%2F%2Fwww.qqeng.com%2Flp%2Fjpcampustop_affiliate%2F",
     measurementImageUrl: "https://www12.a8.net/0.gif?a8mat=4BE8KV+5CWIBM+4HHM+ZPKV6",
-    infoDate: "2026-10-10",
+    infoDate: "2026-10-11",
     options: [],
     steps: [],
     faqs: [],
