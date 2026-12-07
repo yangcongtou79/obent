@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
-@variant dark (@media (prefers-color-scheme: dark));
+/* dark: クラスは使わない（明るいデザインに統一）。LPの暗い表示は下の :root の切り替えで今まで通り動く */
+@custom-variant dark (&:where(.force-dark, .force-dark *));
 
 :root {
   --font-sans: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'BIZ UDPGothic',
@@ -135,4 +136,192 @@ body {
 .cta-btn:hover {
   background-color: var(--cta-hover);
   color: var(--cta-text);
+}
+
+/* =========================================================
+   あたたかいデザイン（LP以外のページだけ）
+   (main)/layout.tsx の .site-warm の中だけに効く
+   ========================================================= */
+.site-warm {
+  --bg-base: #fff9ef;
+  --bg-surface: #ffffff;
+  --bg-soft: #fdf1de;
+  --text-on: #4a3f3a;
+  --text-dim: #7a6d66;
+  --border: #efe3d2;
+  --accent: #c2554d;
+  --accent-dark: #a9443d;
+  --accent-soft: #fce5e1;
+  --green: #3f9a74;
+  --green-dark: #2f7c5b;
+  --green-soft: #e3f3ea;
+  --blue: #3e86b8;
+  --blue-soft: #e2eff9;
+  --yellow: #b07a1c;
+  --yellow-soft: #fcf0d6;
+  --purple: #8c6bb8;
+  --purple-soft: #eee7f8;
+  --cta-bg: #c2554d;
+  --cta-hover: #a9443d;
+  --cta-text: #ffffff;
+  --shadow: 0 2px 0 rgba(74, 63, 58, 0.04), 0 8px 24px rgba(74, 63, 58, 0.07);
+
+  /* 記事ページのグレー文字を、こげ茶系に置きかえる */
+  --color-zinc-50: #fffdf8;
+  --color-zinc-100: #fbf4e8;
+  --color-zinc-200: #efe3d2;
+  --color-zinc-300: #e2d3bf;
+  --color-zinc-400: #a89a90;
+  --color-zinc-500: #8a7d75;
+  --color-zinc-600: #6e625b;
+  --color-zinc-700: #5a4e48;
+  --color-zinc-800: #4a3f3a;
+  --color-zinc-900: #3a312d;
+  --color-slate-700: #c2554d;
+
+  background-color: var(--bg-base);
+  color: var(--text-on);
+  min-height: 100vh;
+}
+
+.site-warm h1,
+.site-warm h2,
+.site-warm h3,
+.site-warm .round {
+  font-family: var(--font-round), "Hiragino Maru Gothic ProN", var(--font-sans);
+  letter-spacing: 0.03em;
+}
+
+/* 記事・テーマページの部品 */
+.site-warm .prose-content section h2 {
+  border-left: 0;
+  padding-left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.site-warm .prose-content section h2::before {
+  content: "";
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  box-shadow: 0 0 0 5px var(--accent-soft);
+}
+.site-warm .summary-box {
+  border: 0;
+  border-radius: 20px;
+  background: var(--yellow-soft);
+  padding: 1.25rem 1.5rem;
+}
+.site-warm .link-card {
+  border: 0;
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+.site-warm .link-card:hover {
+  transform: translateY(-3px);
+}
+.site-warm .table-scroll {
+  border-radius: 14px;
+}
+.site-warm .table-scroll thead tr {
+  background-color: var(--bg-soft);
+}
+.site-warm .table-scroll tbody tr:nth-child(even) {
+  background-color: #fffdf8;
+}
+.site-warm .cta-btn {
+  border-radius: 999px;
+  box-shadow: 0 4px 0 var(--accent-dark);
+  font-family: var(--font-round), var(--font-sans);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.site-warm .cta-btn:hover {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 var(--accent-dark);
+}
+
+/* ボタン */
+.w-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-round), var(--font-sans);
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1.4;
+  border-radius: 999px;
+  padding: 12px 24px;
+  border: 2px solid transparent;
+  white-space: nowrap;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.w-btn:hover { transform: translateY(2px); }
+.w-btn-red { background: var(--accent); color: #fff; box-shadow: 0 4px 0 var(--accent-dark); }
+.w-btn-red:hover { box-shadow: 0 2px 0 var(--accent-dark); }
+.w-btn-green { background: var(--green); color: #fff; box-shadow: 0 4px 0 var(--green-dark); }
+.w-btn-green:hover { box-shadow: 0 2px 0 var(--green-dark); }
+.w-btn-white { background: #fff; color: var(--text-on); border-color: var(--border); box-shadow: 0 4px 0 var(--border); }
+.w-btn-white:hover { box-shadow: 0 2px 0 var(--border); }
+.w-btn-more { background: #fff; border: 1.5px solid var(--border); font-size: 13px; padding: 8px 18px; }
+.w-btn-more:hover { transform: none; border-color: var(--accent); color: var(--accent); }
+
+.w-chip {
+  display: inline-block;
+  font-family: var(--font-round), var(--font-sans);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: #fff;
+  transition: all 0.15s ease;
+}
+.w-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+.w-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-round), var(--font-sans);
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+}
+.w-eyebrow::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+
+.w-card {
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+a.w-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(74, 63, 58, 0.12); }
+
+.w-wave { display: block; width: 100%; height: 48px; }
+
+/* 色セット */
+.c-red { --c: var(--accent); --cl: var(--accent-soft); }
+.c-green { --c: var(--green); --cl: var(--green-soft); }
+.c-blue { --c: var(--blue); --cl: var(--blue-soft); }
+.c-yellow { --c: var(--yellow); --cl: var(--yellow-soft); }
+.c-purple { --c: var(--purple); --cl: var(--purple-soft); }
+.c-bg { background: var(--cl); }
+.c-tx { color: var(--c); }
+.c-tag { background: var(--cl); color: var(--c); }
+
+/* スクロールでふわっと（JSが動いたときだけ隠す） */
+.reveal-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal-ready [data-reveal].is-on { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal-ready [data-reveal] { opacity: 1; transform: none; transition: none; }
 }

@@ -6,9 +6,41 @@ export type Article = {
   description: string;
   publishedAt: string;
   updatedAt: string;
+  /** 記事の上に出す画像（文字なし）と、SNSで共有されたときの画像（タイトル入り） */
+  image?: { fv: string; og: string; alt: string };
 };
 
 export const articles: Article[] = [
+  {
+    slug: "soba",
+    category: "gyouji",
+    theme: "omisoka",
+    title: "年越しそば、子どもはいつから？はじめての日の選び方と、月齢別の大晦日アイデア",
+    description:
+      "そばは表示が義務づけられているアレルギーの原因食品のひとつ。はじめて食べさせる日の選び方と、月齢・年齢別の大晦日の楽しみ方を表にまとめました。",
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    image: {
+      fv: "/images/articles/soba-fv.webp",
+      og: "/images/articles/soba-og.jpg",
+      alt: "",
+    },
+  },
+  {
+    slug: "present",
+    category: "gyouji",
+    theme: "christmas",
+    title: "クリスマスプレゼント、何歳に何をあげる？年齢別の選び方早見表",
+    description:
+      "0歳から小学4年生まで、年齢ごとの遊び方と選び方のコツを表にまとめました。予算の目安と、3歳未満のおもちゃの安全マークもあわせて確認できます。",
+    publishedAt: "2026-12-07",
+    updatedAt: "2026-12-07",
+    image: {
+      fv: "/images/articles/present-fv.webp",
+      og: "/images/articles/present-og.jpg",
+      alt: "クリスマスツリーの横に、年齢順に高くなるプレゼントの箱が並び、ガラガラや積み木、くまのぬいぐるみ、絵本、ボードゲーム、顕微鏡がのっているイラスト",
+    },
+  },
   {
     slug: "timing",
     category: "kosodate",

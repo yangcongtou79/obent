@@ -18,6 +18,12 @@ export const categories: Category[] = [
     description:
       "お宮参り・誕生日・七五三・入園入学など、子育ての節目にまつわる情報をまとめています。",
   },
+  {
+    slug: "gyouji",
+    title: "年中行事",
+    description:
+      "お正月・節分・バレンタイン・こどもの日・クリスマスなど、家族で楽しむ1年の行事にまつわる情報をまとめています。",
+  },
 ];
 
 export const themes: Theme[] = [
@@ -34,6 +40,20 @@ export const themes: Theme[] = [
     title: "子どもの英語",
     description:
       "小学校での英語学習の仕組みや、教室・オンラインの選び方など、子どもの英語にまつわる情報をまとめています。",
+  },
+  {
+    slug: "christmas",
+    categorySlug: "gyouji",
+    title: "クリスマス",
+    description:
+      "年齢に合ったプレゼントの選び方や予算の目安など、子どもと過ごすクリスマスの準備にまつわる情報をまとめています。",
+  },
+  {
+    slug: "omisoka",
+    categorySlug: "gyouji",
+    title: "大晦日",
+    description:
+      "年越しそばや夜の過ごし方など、子どもと迎える大晦日の準備にまつわる情報をまとめています。",
   },
 ];
 

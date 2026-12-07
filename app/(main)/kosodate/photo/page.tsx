@@ -60,7 +60,7 @@ export default function PhotoPage() {
               <div key={i} className="flex items-center">
                 <div className="flex flex-col items-center w-32">
                   <div
-                    className="w-28 px-2 py-3 text-center"
+                    className="w-28 px-2 py-3 text-center rounded-2xl"
                     style={{ backgroundColor: "var(--bg-surface)", border: "1px solid var(--border)" }}
                   >
                     <span className="text-xs font-semibold leading-tight" style={{ color: "var(--text-on)" }}>
