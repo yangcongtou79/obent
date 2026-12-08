@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/lib/site";
 import { getArticle } from "@/content/articles";
@@ -15,6 +16,11 @@ export const metadata: Metadata = {
     type: "article",
     publishedTime: article.publishedAt,
     modifiedTime: article.updatedAt,
+    images: [{ url: article.image!.og, width: 1200, height: 630, alt: article.title }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [article.image!.og],
   },
 };
 
@@ -47,6 +53,17 @@ export default function SchoolPage() {
             <span>更新：<time dateTime={article.updatedAt}>{formatDate(article.updatedAt)}</time></span>
           </div>
         </header>
+
+        <Image
+          src={article.image!.fv}
+          alt={article.image!.alt}
+          width={1600}
+          height={893}
+          priority
+          sizes="(min-width: 768px) 736px, 100vw"
+          className="w-full h-auto rounded-[22px] mb-8"
+          style={{ boxShadow: "var(--shadow)" }}
+        />
 
         {/* Summary */}
         <div className="summary-box">

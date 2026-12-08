@@ -50,6 +50,7 @@ export const articles: Article[] = [
       "前撮り・当日撮影・後撮りの特徴と、予約が取りやすい時期の目安を整理しました。",
     publishedAt: "2026-10-04",
     updatedAt: "2026-10-04",
+    image: { fv: "/images/articles/timing-fv.webp", og: "/images/articles/timing-og.jpg", alt: "衣桁にかけた子ども用の着物と草履、千歳飴の袋、カメラのまわりに、桜の花びらと青葉と紅葉が舞う水彩風のイラスト" },
   },
   {
     slug: "cost",
@@ -60,6 +61,7 @@ export const articles: Article[] = [
       "撮影料・衣装・写真商品など料金の内訳と、予約前に確認しておくポイントをまとめました。",
     publishedAt: "2026-10-04",
     updatedAt: "2026-10-04",
+    image: { fv: "/images/articles/cost-fv.webp", og: "/images/articles/cost-og.jpg", alt: "写真スタジオのカメラと照明、着物やドレスがかかったハンガーラック、アルバム、写真立て、がま口財布の水彩風のイラスト" },
   },
   {
     slug: "plan",
@@ -70,6 +72,7 @@ export const articles: Article[] = [
       "代表的な4つのプランタイプの特徴と、それぞれが向いている家庭を比較します。",
     publishedAt: "2026-10-04",
     updatedAt: "2026-10-04",
+    image: { fv: "/images/articles/plan-fv.webp", og: "/images/articles/plan-og.jpg", alt: "桜・紅葉・鳥居・花束の絵が入った4つの額縁と、子ども用の着物、髪飾り、草履の水彩風のイラスト" },
   },
   {
     slug: "school",
@@ -80,6 +83,7 @@ export const articles: Article[] = [
       "3・4年生の外国語活動と5・6年生の教科としての英語の違いを、授業時数と学習内容から整理しました。",
     publishedAt: "2026-10-06",
     updatedAt: "2026-10-06",
+    image: { fv: "/images/articles/school-fv.webp", og: "/images/articles/school-og.jpg", alt: "黒板と桜の見える窓の前に、地球儀とノートがのった小学校の机と赤いランドセルがある水彩風のイラスト" },
   },
   {
     slug: "compare",
@@ -90,6 +94,7 @@ export const articles: Article[] = [
       "送迎・時間割・学習形式・親の関わりなど、通学とオンラインの特徴を比較しました。",
     publishedAt: "2026-10-06",
     updatedAt: "2026-10-06",
+    image: { fv: "/images/articles/compare-fv.webp", og: "/images/articles/compare-og.jpg", alt: "左に自転車とレッスンバッグが置かれた教室の入口、右にノートパソコンとヘッドセットがあるリビングを並べた水彩風のイラスト" },
   },
   {
     slug: "consultation",
@@ -100,6 +105,7 @@ export const articles: Article[] = [
       "入会前の無料相談や体験で確認しておきたい項目と、家庭側の準備をまとめました。",
     publishedAt: "2026-10-06",
     updatedAt: "2026-10-06",
+    image: { fv: "/images/articles/consultation-fv.webp", og: "/images/articles/consultation-og.jpg", alt: "テーブルの上にノートパソコン、チェックリストのメモ、マグカップ、子ども用のヘッドセットが並んだ水彩風のイラスト" },
   },
 ];
 
