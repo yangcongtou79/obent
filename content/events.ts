@@ -22,7 +22,7 @@ export type YearEvent = {
 };
 
 export const yearEvents: YearEvent[] = [
-  { slug: "shogatsu", name: "お正月", icon: "🎍", color: "red", date: { kind: "fixed", month: 1, day: 1 }, dateLabel: "1月1日", note: "おせち・お年玉・初詣。人気のおせちは秋ごろから予約がはじまります。" },
+  { slug: "shogatsu", name: "お正月", icon: "🎍", color: "red", date: { kind: "fixed", month: 1, day: 1 }, dateLabel: "1月1日", note: "おせち・お年玉・初詣。人気のおせちは秋ごろから予約がはじまります。", articleSlug: "otoshidama" },
   { slug: "setsubun", name: "節分", icon: "👹", color: "yellow", date: { kind: "fixed", month: 2, day: 3 }, dateLabel: "2月3日ごろ", note: "豆まきと恵方巻き。小さな子は豆をのどにつまらせないよう気をつけて。" },
   { slug: "valentine", name: "バレンタイン", icon: "🍫", color: "red", date: { kind: "fixed", month: 2, day: 14 }, dateLabel: "2月14日", note: "親子で手づくりチョコを楽しむ家庭も。材料は早めにそろえておくと安心。" },
   { slug: "hinamatsuri", name: "ひな祭り", icon: "🎎", color: "purple", date: { kind: "fixed", month: 3, day: 3 }, dateLabel: "3月3日", note: "ひな人形は立春のころから飾りはじめる家庭が多い行事です。" },

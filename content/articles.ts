@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "otoshidama",
+    category: "gyouji",
+    theme: "shogatsu",
+    title: "子どものお年玉、どう管理する？学年別の金額と「貯める・使う」の分け方",
+    description:
+      "全国約5万人の小・中・高校生への調査をもとに、学年別のお年玉の金額と、もらったお年玉をどうしているかを図にまとめました。親が預かる時期から自分で管理する時期まで、学年別の目安も紹介します。",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
+    image: {
+      fv: "/images/articles/otoshidama-fv.webp",
+      og: "/images/articles/otoshidama-og.jpg",
+      alt: "紅白のぽち袋とピンクのぶたの貯金箱、がま口のおさいふ、小さな門松と梅の花のイラスト",
+    },
+  },
+  {
     slug: "soba",
     category: "gyouji",
     theme: "omisoka",

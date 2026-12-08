@@ -55,6 +55,13 @@ export const themes: Theme[] = [
     description:
       "年越しそばや夜の過ごし方など、子どもと迎える大晦日の準備にまつわる情報をまとめています。",
   },
+  {
+    slug: "shogatsu",
+    categorySlug: "gyouji",
+    title: "お正月",
+    description:
+      "お年玉の管理のしかたなど、子どもと迎えるお正月の準備にまつわる情報をまとめています。",
+  },
 ];
 
 export function getThemesByCategory(categorySlug: string): Theme[] {

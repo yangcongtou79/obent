@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/gyouji/`, lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/gyouji/christmas/`, lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/gyouji/omisoka/`, lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/gyouji/shogatsu/`, lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/about/`, lastModified: "2026-10-04", changeFrequency: "yearly", priority: 0.3 },
     { url: `${base}/privacy/`, lastModified: "2026-10-04", changeFrequency: "yearly", priority: 0.3 },
   ];
