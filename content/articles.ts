@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "mamemaki",
+    category: "gyouji",
+    theme: "setsubun",
+    title: "節分の豆は何歳から？5歳以下の子と安全に楽しむ豆まき 年齢別早見表",
+    description:
+      "消費者庁は、かたい豆やナッツ類を5歳以下の子どもに食べさせないよう呼びかけています。年齢別の豆まきの楽しみ方、豆のかわりに使えるもの、当日の安全チェックリストを表と図でまとめました。",
+    publishedAt: "2026-12-14",
+    updatedAt: "2026-12-14",
+    image: {
+      fv: "/images/articles/mamemaki-fv.webp",
+      og: "/images/articles/mamemaki-og.jpg",
+      alt: "木の升に入った豆、小分けの豆の袋、丸めた新聞紙のボール、笑顔の鬼のお面、ヒイラギの枝を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "otoshidama",
     category: "gyouji",
     theme: "shogatsu",

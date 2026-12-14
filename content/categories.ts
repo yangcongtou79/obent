@@ -62,6 +62,13 @@ export const themes: Theme[] = [
     description:
       "お年玉の管理のしかたなど、子どもと迎えるお正月の準備にまつわる情報をまとめています。",
   },
+  {
+    slug: "setsubun",
+    categorySlug: "gyouji",
+    title: "節分",
+    description:
+      "豆まきの安全な楽しみ方など、子どもと迎える節分の準備にまつわる情報をまとめています。",
+  },
 ];
 
 export function getThemesByCategory(categorySlug: string): Theme[] {
