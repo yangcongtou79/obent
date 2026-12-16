@@ -69,6 +69,13 @@ export const themes: Theme[] = [
     description:
       "豆まきの安全な楽しみ方など、子どもと迎える節分の準備にまつわる情報をまとめています。",
   },
+  {
+    slug: "valentine",
+    categorySlug: "gyouji",
+    title: "バレンタイン",
+    description:
+      "子どもとチョコの付き合い方や親子の手作りなど、家族で楽しむバレンタインの準備にまつわる情報をまとめています。",
+  },
 ];
 
 export function getThemesByCategory(categorySlug: string): Theme[] {

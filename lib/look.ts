@@ -10,6 +10,7 @@ export const themeLook: Record<string, { color: ColorKey; icon: string; label: s
   omisoka: { color: "purple", icon: "🎆", label: "大晦日" },
   shogatsu: { color: "red", icon: "🎍", label: "お正月" },
   setsubun: { color: "yellow", icon: "👹", label: "節分" },
+  valentine: { color: "red", icon: "🍫", label: "バレンタイン" },
 };
 
 export const articleIcon: Record<string, string> = {
@@ -23,6 +24,7 @@ export const articleIcon: Record<string, string> = {
   soba: "🍜",
   otoshidama: "🧧",
   mamemaki: "🫘",
+  choco: "🍫",
 };
 
 export function articleUrl(a: { category: string; theme: string; slug: string }) {

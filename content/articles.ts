@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "choco",
+    category: "gyouji",
+    theme: "valentine",
+    title: "子どものチョコ、カフェインはどのくらい？年齢別の目安と親子で楽しむバレンタイン手作りガイド",
+    description:
+      "チョコレートにはカフェインがふくまれ、カカオ分が高いほど多くなります。板チョコ1枚のカフェインと子どもの一日の目安をグラフと早見表でくらべ、年齢別の手作りの分担、友チョコ前に知りたいアレルギー表示もまとめました。",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    image: {
+      fv: "/images/articles/choco-fv.webp",
+      og: "/images/articles/choco-og.jpg",
+      alt: "湯せんで溶かしたチョコのボウル、ハート型のチョコ型、手作りチョコを並べた網、カラフルなトッピングの小皿、リボンをかけたプレゼント袋を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "mamemaki",
     category: "gyouji",
     theme: "setsubun",
