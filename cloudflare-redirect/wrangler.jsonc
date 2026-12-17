@@ -1,0 +1,10 @@
+{
+  // obent.jp → www.obent.jp の転送だけを行う小さな設定
+  "name": "obent-redirect",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "obent.jp/*", "zone_name": "obent.jp" }
+  ]
+}

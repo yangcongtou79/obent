@@ -2,8 +2,12 @@
   // Cloudflare の設定(obent.jp)
   "name": "obent",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    { "pattern": "www.obent.jp/*", "zone_name": "obent.jp" }
+  ]
 }
