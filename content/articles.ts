@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "kazari",
+    category: "gyouji",
+    theme: "christmas",
+    title: "クリスマスの飾りとおもちゃ、小さな子の誤飲・やけどを防ぐには？気をつけたい物の早見表とチェックリスト",
+    description:
+      "3歳児の口の大きさは直径約4cm。誤飲がいちばん多い6〜11か月をはじめ、年齢別の注意点を国のデータのグラフで確認できます。オーナメント・ボタン電池・磁石・キャンドルの早見表、飾りつけの安全チェックリスト、もしものときの相談先もまとめました。",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    image: {
+      fv: "/images/articles/kazari-fv.webp",
+      og: "/images/articles/kazari-og.jpg",
+      alt: "木の台にのせた小さなクリスマスツリーとキャンドル、ふたつきの木箱、床に置いた布のサンタ人形とくまのぬいぐるみ、リボンのかかったプレゼント箱を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "choco",
     category: "gyouji",
     theme: "valentine",
