@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "yofukashi",
+    category: "gyouji",
+    theme: "omisoka",
+    title: "大晦日、子どもは何時に寝かせる？起きる時刻から逆算する早見表と、お正月のもどし方",
+    description:
+      "睡眠時間の目安は3〜5歳が10〜13時間、小学生が9〜12時間。元日に起きる時刻から寝る時刻を逆算できる早見表と、平日・休日の寝る時刻の調査グラフ、夜ふかしなしで楽しむ「おうち年越し」の例、お正月の生活リズムのもどし方をまとめました。",
+    publishedAt: "2026-12-19",
+    updatedAt: "2026-12-19",
+    image: {
+      fv: "/images/articles/yofukashi-fv.webp",
+      og: "/images/articles/yofukashi-og.jpg",
+      alt: "三日月と星が見える窓のそばで、キルトのふとんに入って眠るくまのぬいぐるみと、小さな台にのったランプ、湯気の立つマグカップを描いた水彩イラスト",
+    },
+  },
+  {
     slug: "kazari",
     category: "gyouji",
     theme: "christmas",
