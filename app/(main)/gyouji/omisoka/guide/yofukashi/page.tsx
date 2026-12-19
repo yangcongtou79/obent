@@ -346,22 +346,22 @@ export default function YofukashiPage() {
               大人よりずっと長いですよね。この目安のいちばん短い時間（3〜5歳は10時間、小学生は9時間）を、起きる時刻から引いてみました。
             </p>
 
-            <div className="table-scroll mt-5">
+            <div className="mt-5">
               <table className="w-full text-sm border-collapse border border-zinc-200">
                 <caption className="round font-black text-[15px] text-left mb-3" style={{ color: "var(--text-on)" }}>元日に起きる時刻から逆算 早見表</caption>
                 <thead>
                   <tr>
-                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">元日に起きる時刻</th>
-                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">3〜5歳</th>
-                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">小学生</th>
+                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">起きる時刻</th>
+                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">3〜5歳が寝る時刻</th>
+                    <th scope="col" className="text-left p-3 border border-zinc-200 font-semibold">小学生が寝る時刻</th>
                   </tr>
                 </thead>
                 <tbody>
                   {backward.map((b) => (
                     <tr key={b.wake}>
                       <th scope="row" className="text-left p-3 border border-zinc-200 font-semibold">{b.wake}</th>
-                      <td className="p-3 border border-zinc-200"><strong>{b.infant}</strong>までに寝る</td>
-                      <td className="p-3 border border-zinc-200"><strong>{b.school}</strong>までに寝る</td>
+                      <td className="p-3 border border-zinc-200"><strong>{b.infant}</strong>まで</td>
+                      <td className="p-3 border border-zinc-200"><strong>{b.school}</strong>まで</td>
                     </tr>
                   ))}
                 </tbody>
