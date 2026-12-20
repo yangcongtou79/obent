@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "osechi",
+    category: "gyouji",
+    theme: "shogatsu",
+    title: "おせち、子どもはどれを食べられる？料理別・年齢別の早見表と塩分の目安",
+    description:
+      "栗きんとん・伊達巻・黒豆・えび・おもちなど、おせちとお雑煮を料理別・年齢別の早見表に。かまぼこは100gで食塩2.5g、3〜5歳の1日の目標は3.5g未満など、塩分のグラフと、はちみつ・アレルギーの注意点、食べさせるときのチェックリストもまとめました。",
+    publishedAt: "2026-12-20",
+    updatedAt: "2026-12-20",
+    image: {
+      fv: "/images/articles/osechi-fv.webp",
+      og: "/images/articles/osechi-og.jpg",
+      alt: "朱色のお重に入ったかまぼこ・伊達巻・黒豆・栗きんとん・えび・紅白なますと、伊達巻と栗きんとんを少しずつのせた子ども用のお皿、スプーンとフォーク、松と南天の小枝を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "yofukashi",
     category: "gyouji",
     theme: "omisoka",
