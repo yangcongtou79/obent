@@ -28,6 +28,7 @@ export const articleIcon: Record<string, string> = {
   kazari: "🎄",
   yofukashi: "🌙",
   osechi: "🍱",
+  ehomaki: "🍣",
 };
 
 export function articleUrl(a: { category: string; theme: string; slug: string }) {

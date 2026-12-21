@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ehomaki",
+    category: "gyouji",
+    theme: "setsubun",
+    title: "子どもの恵方巻き、丸かぶりしても大丈夫？年齢別の切り方と具材の早見表",
+    description:
+      "消費者庁は、恵方巻きの海苔もかみ切りにくい食品の一つとして、小さく切り分けるよう呼びかけています。離乳期から小学生までの年齢別の食べ方、卵焼き・えび・いかなど具材別の早見表、園の給食の目安、予約で買いすぎを防ぐコツ、当日のチェックリストをまとめました。",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    image: {
+      fv: "/images/articles/ehomaki-fv.webp",
+      og: "/images/articles/ehomaki-og.jpg",
+      alt: "木のまな板の上で切り分けた、卵焼き・きゅうり・ツナ入りの太巻きと、子ども用の小皿とフォーク、湯のみ、豆の入った木の升、ヒイラギの小枝を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "osechi",
     category: "gyouji",
     theme: "shogatsu",
