@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "eisei",
+    category: "gyouji",
+    theme: "valentine",
+    title: "手作りチョコ、友だちに渡しても大丈夫？衛生と保存の早見表と、親子の手洗いのコツ",
+    description:
+      "2025年の食中毒の患者さんのうち75.1%はノロウイルス。11月ごろから増え、バレンタインの時期もまだ流行の季節です。手洗いでウイルスがどこまで減るかの図、チョコの種類別の保存の早見表、作る日から渡す日までの段取り、親子でできる衛生チェックリストをまとめました。",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    image: {
+      fv: "/images/articles/eisei-fv.webp",
+      og: "/images/articles/eisei-og.jpg",
+      alt: "ハート型の手作りチョコを並べたガラスの保存容器、泡のついたハンドソープのボトルとたたんだ白いタオル、リボンをかけたチョコの袋、木のヘラとスプーンを描いた水彩イラスト",
+    },
+  },
+  {
     slug: "ehomaki",
     category: "gyouji",
     theme: "setsubun",
