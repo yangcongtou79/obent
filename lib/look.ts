@@ -30,6 +30,7 @@ export const articleIcon: Record<string, string> = {
   osechi: "🍱",
   ehomaki: "🍣",
   eisei: "🧼",
+  osouji: "🧹",
 };
 
 export function articleUrl(a: { category: string; theme: string; slug: string }) {

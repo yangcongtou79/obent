@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "osouji",
+    category: "gyouji",
+    theme: "omisoka",
+    title: "大掃除、子どもに何を任せる？年齢別のお手伝い早見表と、洗剤・窓の安全チェックリスト",
+    description:
+      "大掃除デビューは3歳がいちばん多く18.6%。0歳から小学生までの年齢別お手伝い早見表、任せたい掃除・任せたくない掃除のグラフ、消費者庁が紹介する掃除中の子どもの事故、塩素系洗浄剤とまぜてはいけない物の図、大晦日までのスケジュールをまとめました。",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    image: {
+      fv: "/images/articles/osouji-fv.webp",
+      og: "/images/articles/osouji-og.jpg",
+      alt: "窓からの冬の光がさす部屋の床に、木のほうきとちりとり、ブリキのバケツ、たたんだぞうきん、小さなゴム手袋、白いスプレーボトルとブラシが入った木箱を並べた水彩イラスト",
+    },
+  },
+  {
     slug: "eisei",
     category: "gyouji",
     theme: "valentine",
