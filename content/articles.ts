@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "kisei",
+    category: "gyouji",
+    theme: "shogatsu",
+    title: "お正月の帰省、子どもと車でどう乗り切る？渋滞予測のグラフと年齢別の過ごし方早見表",
+    description:
+      "2026〜2027年の年末年始は、10km以上の渋滞が全国で248回の予測。日ごとの渋滞グラフと時間をずらしたときの所要時間、0歳から小学生までの年齢別の過ごし方、5歳で65.7%に下がるチャイルドシートの使用率、冬の上着の注意点、出発前のチェックリストをまとめました。",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    image: {
+      fv: "/images/articles/kisei-fv.webp",
+      og: "/images/articles/kisei-og.jpg",
+      alt: "雪をかぶった山へ続く道を、屋根に旅行かばんを積んだ赤い車が走り、手前にチャイルドシート、たたんだ毛布、子ども用のマグ、くまのぬいぐるみ、松と南天の小枝を並べた水彩イラスト",
+    },
+  },
+  {
     slug: "osouji",
     category: "gyouji",
     theme: "omisoka",
