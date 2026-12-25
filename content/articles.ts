@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "oni",
+    category: "gyouji",
+    theme: "setsubun",
+    title: "節分の鬼、怖がって泣く子はどうする？年齢別の「鬼の出し方」早見表と、声かけのコツ",
+    description:
+      "家庭での豆まき、鬼役を立てない家庭は25.79%。0歳から小学生までの年齢別「鬼の出し方」早見表、幼児が怖いものの研究グラフ、怖さで選べる鬼の出し方くらべ、泣いてしまったときの4ステップ、言いかえの声かけ、豆まき前のチェックリストをまとめました。",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    image: {
+      fv: "/images/articles/oni-fv.webp",
+      og: "/images/articles/oni-og.jpg",
+      alt: "にっこり笑った赤鬼と青鬼の手作りお面、丸めた紙のボールが入った木の升、クレヨン、小さなくまのぬいぐるみ、ヒイラギの小枝を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "kisei",
     category: "gyouji",
     theme: "shogatsu",
