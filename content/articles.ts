@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "tomochoco",
+    category: "gyouji",
+    theme: "valentine",
+    title: "小学生の友チョコ、いつ・だれに・何人に渡す？2027年は日曜日 日にち別・学年別の早見表",
+    description:
+      "2027年のバレンタインは日曜日。友チョコを渡す日の早見表、贈った子は7歳の53.7%がいちばん多い年齢別グラフ、学年別の楽しみ方、学校の決まりの確認、手作りと市販の渡し方くらべ、親どうしのメッセージ文例、安心チェックリストをまとめました。",
+    publishedAt: "2026-12-26",
+    updatedAt: "2026-12-26",
+    image: {
+      fv: "/images/articles/tomochoco-fv.webp",
+      og: "/images/articles/tomochoco-og.jpg",
+      alt: "リボンをかけた透明の袋に入ったハート型のクッキーとチョコ、赤いリボンの小箱、無地のカードと色鉛筆、紙の手さげ袋、ピンクの花の小枝を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "oni",
     category: "gyouji",
     theme: "setsubun",
