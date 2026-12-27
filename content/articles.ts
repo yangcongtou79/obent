@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "kyubyou",
+    category: "gyouji",
+    theme: "omisoka",
+    title: "年末年始、子どもが熱を出したら？受診の目安の早見表と、休み中の病院の探し方",
+    description:
+      "年末年始に子どもが熱を出したときの、119番・急患診療所・おうちで様子見の目安を早見表に。仙台市の急病診療所で年末年始に混んだ日のグラフ、休み中の病院の探し方、#8000に多い相談、日にち別の動き方、病院へ持っていく物のチェックリストをまとめました。",
+    publishedAt: "2026-12-27",
+    updatedAt: "2026-12-27",
+    image: {
+      fv: "/images/articles/kyubyou-fv.webp",
+      og: "/images/articles/kyubyou-og.jpg",
+      alt: "木のテーブルの上に、体温計、水の入ったコップ、子ども用のマグ、水色の保冷剤、たたんだ白いタオル、毛布にくるまったくまのぬいぐるみ、松と南天の小枝を並べた水彩イラスト",
+    },
+  },
+  {
     slug: "tomochoco",
     category: "gyouji",
     theme: "valentine",
