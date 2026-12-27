@@ -382,12 +382,12 @@ export default function KyubyouPage() {
                       style={{ height: `${Math.round((d.v / dayMax) * 150)}px`, background: d.v === dayMax ? "var(--accent)" : "var(--green)" }}
                       aria-hidden="true"
                     />
-                    <span className={`block text-[10px] sm:text-xs mt-1 ${d.v === dayMax ? "font-black" : ""}`}>{d.d}</span>
+                    <span className={`block text-[10px] sm:text-xs mt-1 ${d.v === dayMax ? "font-black" : ""}`}><span className="hidden sm:inline">{d.d.split("/")[0]}/</span>{d.d.split("/")[1]}</span>
                     <span className="block text-[10px] sm:text-xs text-zinc-500">{d.w}</span>
                   </li>
                 ))}
               </ul>
-              <p className="text-xs mt-2 text-zinc-500">棒の上の数字は人数です。</p>
+              <p className="text-xs mt-2 text-zinc-500">棒の上の数字は人数<span className="sm:hidden">、下の数字は日にち（12月28日〜1月5日）</span>です。</p>
             </Figure>
             <p>
               12月29日〜1月3日の6日間で見ると、前の年の1,203人から1,758人に増え、そのうち約3割（28.2%）がインフルエンザでした。市は、開いている医療機関が少なく患者が集中して、<strong>受付から薬の受け取りまで、すべてで待ち時間が長くなった</strong>と報告しています。
