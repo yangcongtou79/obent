@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "screentime",
+    category: "gyouji",
+    theme: "shogatsu",
+    title: "お正月休み、動画とゲームは1日どのくらい？年齢別の平均時間グラフと、約束の早見表",
+    description:
+      "ネットを使う子の平均は平日でも5歳で約1時間58分、9歳で約2時間46分。1〜9歳の年齢別グラフ、WHOと日本小児科医会の時間の目安、お正月の約束の早見表、合計2時間の1日の組み立て例、帰省の日の考え方、課金をふせぐチェックリストをまとめました。",
+    publishedAt: "2026-12-29",
+    updatedAt: "2026-12-29",
+    image: {
+      fv: "/images/articles/screentime-fv.webp",
+      og: "/images/articles/screentime-og.jpg",
+      alt: "赤い模様のふとんがかかったこたつの上に、画面の消えたタブレット、ゲームのコントローラー、赤い砂時計、かごに入ったみかん、こま、羽子板と羽根、松と南天の小枝を並べた水彩イラスト",
+    },
+  },
+  {
     slug: "kyubyou",
     category: "gyouji",
     theme: "omisoka",
