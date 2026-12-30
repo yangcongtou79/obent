@@ -36,6 +36,7 @@ export const articleIcon: Record<string, string> = {
   tomochoco: "💝",
   kyubyou: "🤒",
   screentime: "🎮",
+  yurai: "📅",
 };
 
 export function articleUrl(a: { category: string; theme: string; slug: string }) {

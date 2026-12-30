@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "yurai",
+    category: "gyouji",
+    theme: "setsubun",
+    title: "2027年の節分はいつ？なぜ豆をまくの？日にちの早見表と、年齢別の答え方",
+    description:
+      "2027年の節分は2月3日（水）。2033年までの日にちの早見表、2月2日の年がある理由のグラフ、「節分ってなに？」の年齢別の答え方、豆・鬼・いわしの「なんで？」への答え、豆まきの歴史、準備スケジュールとチェックリストをまとめました。",
+    publishedAt: "2026-12-30",
+    updatedAt: "2026-12-30",
+    image: {
+      fv: "/images/articles/yurai-fv.webp",
+      og: "/images/articles/yurai-og.jpg",
+      alt: "木の升に入った煎り大豆、にっこり笑った赤い鬼のお面、緑のひいらぎの小枝、小さな雪だるま、雪が少し残った梅の枝とピンクの花を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "screentime",
     category: "gyouji",
     theme: "shogatsu",
