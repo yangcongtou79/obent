@@ -370,12 +370,12 @@ export default function YuraiPage() {
               「節分って3日だよね？ あれ、2日の年もあった？」。そのとおりで、<strong>節分の日にちは年によって変わります</strong>。2027年は2月3日の水曜日です。
             </p>
             <div className="table-scroll mt-5">
-              <table className="w-full text-sm border-collapse border border-zinc-200">
+              <table className="w-full text-[13px] sm:text-sm border-collapse border border-zinc-200" style={{ minWidth: 0 }}>
                 <thead>
                   <tr>
                     <th scope="col" className={th}>年</th>
                     <th scope="col" className={th}>節分</th>
-                    <th scope="col" className={th}>立春をむかえる時刻</th>
+                    <th scope="col" className={th}>立春の時刻</th>
                   </tr>
                 </thead>
                 <tbody>
