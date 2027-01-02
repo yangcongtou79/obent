@@ -76,6 +76,13 @@ export const themes: Theme[] = [
     description:
       "子どもとチョコの付き合い方や親子の手作りなど、家族で楽しむバレンタインの準備にまつわる情報をまとめています。",
   },
+  {
+    slug: "hinamatsuri",
+    categorySlug: "gyouji",
+    title: "ひな祭り",
+    description:
+      "ひな人形を出す日・しまう日の目安など、子どもと迎えるひな祭りの準備にまつわる情報をまとめています。",
+  },
 ];
 
 export function getThemesByCategory(categorySlug: string): Theme[] {

@@ -11,6 +11,7 @@ export const themeLook: Record<string, { color: ColorKey; icon: string; label: s
   shogatsu: { color: "red", icon: "🎍", label: "お正月" },
   setsubun: { color: "yellow", icon: "👹", label: "節分" },
   valentine: { color: "red", icon: "🍫", label: "バレンタイン" },
+  hinamatsuri: { color: "purple", icon: "🎎", label: "ひな祭り" },
 };
 
 export const articleIcon: Record<string, string> = {
@@ -37,6 +38,7 @@ export const articleIcon: Record<string, string> = {
   kyubyou: "🤒",
   screentime: "🎮",
   yurai: "📅",
+  hinakazari: "🎎",
 };
 
 export function articleUrl(a: { category: string; theme: string; slug: string }) {

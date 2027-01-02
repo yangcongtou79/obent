@@ -12,6 +12,21 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "hinakazari",
+    category: "gyouji",
+    theme: "hinamatsuri",
+    title: "ひな人形はいつ出して、いつしまう？2027年の早見カレンダーと、しまい方6ステップ",
+    description:
+      "2027年は2月4日（木）の立春から19日ごろまでに出して、3月4日から4月上旬の晴れた日にしまうのが目安。曜日つきの早見カレンダー、湿度のグラフ、「しまい遅れ」の言い伝えの答え、年齢別の飾り方のコツ、しまい方6ステップとチェックリストをまとめました。",
+    publishedAt: "2027-01-02",
+    updatedAt: "2027-01-02",
+    image: {
+      fv: "/images/articles/hinakazari-fv.webp",
+      og: "/images/articles/hinakazari-og.jpg",
+      alt: "金色の屏風の前に並んだ男雛と女雛のひな人形、花びんにいけた桃の花、白い薄紙の入った木の収納箱、毛ばたき、ひし餅を描いた水彩イラスト",
+    },
+  },
+  {
     slug: "yurai",
     category: "gyouji",
     theme: "setsubun",

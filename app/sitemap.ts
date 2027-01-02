@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/gyouji/shogatsu/`, lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/gyouji/setsubun/`, lastModified: "2026-12-14", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/gyouji/valentine/`, lastModified: "2026-12-16", changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/gyouji/hinamatsuri/`, lastModified: "2027-01-02", changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/about/`, lastModified: "2026-10-04", changeFrequency: "yearly", priority: 0.3 },
     { url: `${base}/privacy/`, lastModified: "2026-10-04", changeFrequency: "yearly", priority: 0.3 },
   ];
